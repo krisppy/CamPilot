@@ -37,6 +37,7 @@ Turn any Xbox / XInput gamepad into a **60 Hz Cinema Camera Gimbal, 6-DOF Viewpo
 | **Orbit-Lock, Persistent Start Pose Reset & Live Viewport HUD** | Yes | Yes |
 | **Object Pilot & Record Mode** *(View-Relative, Drone + Auto-Bank, True 360° Flight Sim, Vehicle/Car)* | — | **Yes** |
 | **Camera Follow Mode** *(Chase Cam & Tripod Track + Live Follow Recording + LB/RB Zoom + Turbulence Shake)* | — | **Yes** |
+| **Ground / Road Snap & Wall Collision** *(4-wheel vehicle road & slope alignment, hierarchy bounding-box bumper collision, Camera Eye-Height terrain walking & wall sliding)* | — | **Yes** |
 | **Organic Handheld Breathing / Camera Shake** | — | **Yes** |
 | **8 Cinema Feel Presets** *(Cinema Crane, Handheld Doc, FPV Drone, Turntable, ArchViz Walk, Macro / Product, Action Chase, Zero-G Space)* | — | **Yes** |
 
@@ -45,13 +46,15 @@ Turn any Xbox / XInput gamepad into a **60 Hz Cinema Camera Gimbal, 6-DOF Viewpo
 ## Documentation & Roadmap
 - 📖 **[Read the CamPilot v1.0.0 User Guide](USER_GUIDE.md)**
 - **v1.0.0 (Current — Final Testing):** Windows (`xinput1_4.dll`) release of CamPilot Standard (Free) & CamPilot Pro ($5).
-- **v1.1.0 (Planned):** Cross-platform gamepad backends for Linux (`/dev/input/js0`) and macOS (`GameController.framework` / `IOKit`).
+- **v1.1.0 (Planned):** Native zero-dependency PlayStation DualSense / DualShock 4 HID support on Windows, plus cross-platform gamepad backends for Linux (`/dev/input/js0`) and macOS (`GameController.framework` / `IOKit`).
 
 ---
 
-## Requirements
+## Requirements & Controller Support
 - **Blender** 4.2.0 or newer (verified on Blender 4.2 LTS – 5.3.0)
-- **Windows** (64-bit) with any Xbox / XInput-compatible controller
+- **Windows** (64-bit)
+- **Native Plug-and-Play Controllers:** Any Xbox / XInput-compatible controller (Xbox Series X|S, Xbox One, Xbox 360, 8BitDo, Logitech F310/F710, Flydigi, etc.)
+- **PlayStation Controllers (PS5 DualSense / PS4 DualShock 4):** Fully supported on Windows via **[DS4Windows](https://ds4-windows.com/)** (free) or **DualSenseX** (emulating XInput; Cross = `A`, Circle = `B`, Square = `X`, Triangle = `Y`, L2/R2 = `LT/RT`). Native direct PlayStation HID support is planned for v1.1.0.
 
 ## Feedback & Feature Requests
 Have a controller mapping suggestion or feature idea before launch? Open an issue in the **[Issues](https://github.com/krisppy/CamPilot/issues)** tab!
