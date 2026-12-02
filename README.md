@@ -56,5 +56,6 @@ Turn any Xbox / XInput gamepad into a **60 Hz Cinema Camera Gimbal, 6-DOF Viewpo
 - **Native Plug-and-Play Controllers:** Any Xbox / XInput-compatible controller (Xbox Series X|S, Xbox One, Xbox 360, 8BitDo, Logitech F310/F710, Flydigi, etc.)
 - **PlayStation Controllers (PS5 DualSense / PS4 DualShock 4):** Fully supported on Windows via **[DS4Windows](https://ds4-windows.com/)** (free) or **DualSenseX** (emulating XInput; Cross = `A`, Circle = `B`, Square = `X`, Triangle = `Y`, L2/R2 = `LT/RT`). Native direct PlayStation HID support is planned for v1.1.0.
 
-## Feedback & Feature Requests
-Have a controller mapping suggestion or feature idea before launch? Open an issue in the **[Issues](https://github.com/krisppy/CamPilot/issues)** tab!
+## Feedback, Feature Requests & Discussions
+- **Bug Reports & Feature Requests:** Open a structured report in **[Issues](https://github.com/krisppy/CamPilot/issues/new/choose)**.
+- **Questions, Controller Tips & Ideas:** Join the community in **[Discussions](https://github.com/krisppy/CamPilot/discussions)**.
